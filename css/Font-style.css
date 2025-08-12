@@ -1,0 +1,63 @@
+@font-face {
+    font-family: MyFont;
+    font-weight: 400;
+    src: url(../Media/Fonts/Open_Sans/static/OpenSans-SemiBoldItalic.ttf);
+}
+@font-face{
+    font-family: find;
+    font-weight: 700;
+    src: url(../Media/Fonts/Raleway/static/Raleway-SemiBold.ttf);
+}
+@font-face{
+    font-family: p;
+    font-weight: 200;
+    src: url(../Media/Fonts/Poppins/Poppins-Regular.ttf);
+}
+@font-face{
+    font-family: but;
+    font-weight: bold;
+    src: url(../Media/Fonts/Open_Sans/static/OpenSans-Bold.ttf);
+}
+@font-face{
+    font-family: tac;
+    font-weight: 200;
+    src: url(../Media/Fonts/Open_Sans/static/OpenSans-Regular.ttf);
+}
+@font-face{
+    font-family: he1;
+    src: url(../Media/Fonts/Poppins/Poppins-SemiBold.ttf);
+}
+@font-face{
+    font-family: he2;
+    src: url(../Media/Fonts/Open_Sans/static/OpenSans-Regular.ttf);
+}
+@font-face{
+    font-family: but-1;
+    font-weight: 200;
+    src: url(../Media/Fonts/Roboto_Mono/static/RobotoMono-Regular.ttf);
+}
+@font-face{
+    font-family: but-2;
+    font-weight: 400;
+    src: url(../Media/Fonts/IBM_Plex_Serif/IBMPlexSerif-Light.ttf);
+}
+/* @font-face{
+    font-family: ;
+    font-weight: ;
+    src: url();
+} */
+/* @font-face{
+    font-family: ;
+    font-weight: ;
+    src: url();
+} */
+/* @font-face{
+    font-family: ;
+    font-weight: ;
+    src: url();
+} */
+/* @font-face{
+    font-family: ;
+    font-weight: ;
+    src: url();
+} */
